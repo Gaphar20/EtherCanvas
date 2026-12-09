@@ -272,3 +272,4 @@ When a new event is emitted on-chain, the backend service captures and validates
 - [x] **Contract Tests**: 10 comprehensive automated unit tests passing with Hardhat, Ethers v6, and Chai.
 - [x] **Production Build**: Clean TypeScript compilation (`npm run build`) with zero linting or bundle errors.
 - [x] **Security Audited**: Safe `.gitignore` and `.env.example` templates; `.env` and sensitive secrets are not tracked.
+      Second PR test
